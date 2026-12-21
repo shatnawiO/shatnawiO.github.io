@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Shatnawi, AI Engineer</title>
+<meta name="description" content="AI engineer in Amman building Arabic RAG systems, multimodal models and production ML services.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Mohamed Shatnawi</h1>
+<p class="lead">AI engineer building Arabic language systems and ML services that run in production-style pipelines.</p>
+<p>Based in Amman. B.Sc. Artificial Intelligence, graduating January 2027.</p>
+<p><a class="button" href="#work">See my work</a></p>
+</header>
+<main>
+<section id="work"><h2>Selected work</h2><article><h3>Arabic RAG chatbot</h3><p class="when">Built during my EqraTech internship</p><p>Answers questions asked in Jordanian dialect using documents written in Modern Standard Arabic.</p><ol class="flow"><li>Arabic PDFs</li><li>BGE-M3 and BM25 search</li><li>Reranker</li><li>LLM on vLLM</li></ol><dl><dt>My work</dt><dd>Moved model serving from Ollama to vLLM and made the codebase fully async.</dd><dt>Result</dt><dd>About 2.3 times the throughput after the vLLM migration.</dd><dt>What broke</dt><dd>Arabic PDF tables produced phantom columns and wrong character order. I fixed the extraction.</dd></dl></article><article><h3>MENA stock market forecasting</h3><p class="when">Graduation project, in progress</p><p>A two-branch deep learning model that reads Arabic and English political news alongside market data.</p><ol class="flow"><li>News and prices</li><li>AraBERT and event filtering</li><li>Stockformer variant</li><li>Forecast</li></ol><dl><dt>Data</dt><dd>Nearly 300 companies, mostly listed in Jordan.</dd><dt>Hard part</dt><dd>Yahoo Finance has no fundamentals for Jordan’s exchange.</dd><dt>Solution</dt><dd>Feature availability masking, so uncovered companies still use price and news signals.</dd></dl></article><article><h3>Mobile price ML service</h3><p class="when">Team project, open source</p><p>A phone price classifier shipped as a tested, containerized API.</p><ol class="flow"><li>MLflow tracking</li><li>Promotion gate</li><li>FastAPI and Docker</li><li>GitHub Actions</li></ol><dl><dt>Result</dt><dd>97.5% validation accuracy, 96.3% in 5-fold cross-validation.</dd><dt>Safeguards</dt><dd>20 tests, security scans, and a gate that blocks weak models.</dd></dl><a href="https://github.com/shatnawiO/mobile-price-ml">Read the code on GitHub</a></article></section>
+<section id="about"><h2>About</h2>
+<p>I study Artificial Intelligence at Jordan University of Science and Technology (GPA 3.53). From June to September 2026 I was an AI Engineering Intern at EqraTech, working on agentic AI, retrieval and FastAPI backends.</p>
+<dl><dt>AI</dt><dd>RAG, LangGraph, PyTorch, Hugging Face, Arabic NLP</dd>
+<dt>Engineering</dt><dd>Python, FastAPI, Docker, MLflow, GitHub Actions</dd>
+<dt>Languages</dt><dd>Arabic (native), English (fluent)</dd></dl></section>
+<section id="contact"><h2>Contact</h2>
+<p>I’m looking for AI engineer roles.</p>
+<ul class="contact">
+<li><a href="mailto:moshatnawi23@gmail.com">moshatnawi23@gmail.com</a></li>
+<li><a href="tel:+962798838474">+962 798 838 474</a></li>
+<li><a href="https://github.com/shatnawiO">GitHub</a></li>
+<li><a href="https://linkedin.com/in/mohamed-shatnawi-70408b303">LinkedIn</a></li>
+</ul></section>
+</main></body></html>
