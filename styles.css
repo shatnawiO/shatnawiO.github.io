@@ -14,15 +14,25 @@ article{background:var(--card);padding:1.5rem;margin-bottom:2rem;border-top:4px 
 .diagram{margin:1.5rem 0 .5rem}
 .diagram:not(.branches) .lane{display:contents}
 .branches{flex-direction:column}
-button{flex:1;position:relative;font-size:.95rem;padding:.8rem .5rem;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;animation:flow calc(var(--n)*.8s) calc(var(--i)*.8s) infinite}
+button{flex:1;position:relative;font-size:.95rem;padding:.8rem .5rem;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;}
 button:not(:last-child)::after,.diagram:not(.branches) .lane:not(:last-child) button::after{content:"→";position:absolute;right:-1.1rem;top:50%;translate:0 -50%;color:var(--accent)}
 button[aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:var(--on);animation:none}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@keyframes flow{0%,15%{background:var(--glow);border-color:var(--accent)}25%,100%{background:var(--card)}}
-@media (prefers-reduced-motion:reduce){button{animation:none}}
 .info{min-height:3.4em;color:var(--soft)}
 summary{cursor:pointer;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
 .grid div{border-top:2px solid var(--ink);padding-top:.75rem}
 @media (max-width:46rem){.diagram,.lane{flex-direction:column}button:not(:last-child)::after,.diagram:not(.branches) .lane:not(:last-child) button::after{content:"↓";right:50%;top:auto;bottom:-1.3rem;translate:0}}
 .cv{display:inline-block;margin-left:1rem;font-weight:600}
+h4{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.1rem;margin:2rem 0 .5rem}
+.arch{display:block;width:100%;max-width:30rem;margin:0 auto}
+.arch path{fill:none;stroke:var(--line);stroke-width:2}
+.arch .hit{stroke:var(--accent);stroke-dasharray:6 6;animation:dash 1s linear infinite}
+.arch rect{fill:var(--card);stroke:var(--accent);stroke-width:1.5}
+.arch text{fill:var(--ink);text-anchor:middle;font:600 14px "Bricolage Grotesque",sans-serif}
+.arch .sub{fill:var(--soft);font-weight:400;font-size:12px}
+.arch circle{fill:var(--accent)}
+dl{display:grid;grid-template-columns:10rem 1fr;gap:.6rem 1rem}dt{font-weight:600}dd{margin:0}
+@keyframes dash{to{stroke-dashoffset:-12}}
+@media (max-width:46rem){dl{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.arch circle{display:none}.arch .hit{animation:none}}
