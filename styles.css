@@ -1,28 +1,28 @@
-:root{color-scheme:light;--bg:#eef2f6;--ink:#14213d;--soft:#4a5873;--line:#c3cddc;--accent:#1d46c4;--on:#fff}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101a30;--ink:#e8eefb;--soft:#aab7d1;--line:#2d3b5c;--accent:#8fabff;--on:#101a30}}
+:root{color-scheme:light;--bg:#eef2f6;--card:#fff;--ink:#14213d;--soft:#4a5873;--line:#b9c5da;--accent:#1d46c4;--on:#fff;--glow:#ffd166}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f182d;--card:#18233d;--ink:#e8eefb;--soft:#aab7d1;--line:#34456c;--accent:#8fabff;--on:#0f182d;--glow:#6b5214}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0 auto;max-width:56rem;padding:1.5rem;background:var(--bg);color:var(--ink);font:1.075rem/1.65 "Source Serif 4",Georgia,serif}
-h1,h2,h3,nav,.button{font-family:"Bricolage Grotesque",system-ui,sans-serif}
-h1{font-size:clamp(3rem,13vw,7rem);line-height:.95;margin:0 0 1.5rem;font-weight:800;letter-spacing:-.03em}
-h2{font-size:2rem;margin:0 0 1.5rem}
-h3{font-size:1.45rem;margin:0}
-a{color:var(--accent);text-underline-offset:.2em}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-nav{display:flex;gap:1.5rem;justify-content:flex-end}
-header{padding:4rem 0}
-.lead{font-size:1.5rem;line-height:1.4;max-width:34ch}
-.button{display:inline-block;background:var(--accent);color:var(--on);padding:.75rem 1.25rem;text-decoration:none}
-section{border-top:3px solid var(--ink);padding:2rem 0 3rem}
-article{padding:1.5rem 0 2rem;border-bottom:1px solid var(--line)}
-article p{max-width:65ch}
-.when{margin:.25rem 0;color:var(--soft)}
-.flow{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;font-size:.95rem}
-.flow li{border:1.5px solid var(--accent);padding:.25rem .75rem}
-.flow li:not(:last-child)::after{content:" →";color:var(--accent)}
-dl{display:grid;grid-template-columns:8rem 1fr;gap:.4rem 1rem}
-dt{font-weight:600}
-dd{margin:0}
-.contact{list-style:none;padding:0;font-size:1.3rem;overflow-wrap:anywhere}
-@media (max-width:34rem){dl{grid-template-columns:1fr}dd{margin-bottom:.75rem}}
+body{margin:0 auto;max-width:66rem;padding:1.5rem;background:var(--bg);color:var(--ink);font:1.05rem/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3,nav,button,summary,.cta{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1{font-size:clamp(3rem,12vw,7.5rem);line-height:.95;letter-spacing:-.03em;margin:0 0 1.5rem}
+h2{font-size:2.2rem}h3{font-size:1.35rem;line-height:1.25;margin:0}
+a{color:var(--accent)}nav{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:flex-end}
+header{padding:4rem 0}.lead{font-size:1.5rem;max-width:36ch;line-height:1.4}
+.cta{display:inline-block;background:var(--accent);color:var(--on);padding:.75rem 1.25rem;text-decoration:none}
+article{background:var(--card);padding:1.5rem;margin-bottom:2rem;border-top:4px solid var(--accent)}
+.when{color:var(--soft);margin:.25rem 0}
+.diagram,.lane{display:flex;gap:1.25rem;align-items:stretch}.lane{flex:1}
+.diagram{margin:1.5rem 0 .5rem}
+.diagram:not(.branches) .lane{display:contents}
+.branches{flex-direction:column}
+button{flex:1;position:relative;font-size:.95rem;padding:.8rem .5rem;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;animation:flow calc(var(--n)*.8s) calc(var(--i)*.8s) infinite}
+button:not(:last-child)::after,.diagram:not(.branches) .lane:not(:last-child) button::after{content:"→";position:absolute;right:-1.1rem;top:50%;translate:0 -50%;color:var(--accent)}
+button[aria-pressed=true]{border-color:var(--accent);background:var(--accent);color:var(--on);animation:none}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@keyframes flow{0%,15%{background:var(--glow);border-color:var(--accent)}25%,100%{background:var(--card)}}
+@media (prefers-reduced-motion:reduce){button{animation:none}}
+.info{min-height:3.4em;color:var(--soft)}
+summary{cursor:pointer;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
+.grid div{border-top:2px solid var(--ink);padding-top:.75rem}
+@media (max-width:46rem){.diagram,.lane{flex-direction:column}button:not(:last-child)::after,.diagram:not(.branches) .lane:not(:last-child) button::after{content:"↓";right:50%;top:auto;bottom:-1.3rem;translate:0}}
+.cv{display:inline-block;margin-left:1rem;font-weight:600}
