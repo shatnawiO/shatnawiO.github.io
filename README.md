@@ -16,7 +16,7 @@ I build AI systems that understand Arabic, from PDF parsing and retrieval to mul
 
 ## About the site
 
-Plain HTML, CSS and JavaScript with no build step, hosted on GitHub Pages. It includes animated architecture diagrams, clickable pipeline steps, light and dark themes, and a mobile layout.
+Plain HTML, CSS and JavaScript with no build step, hosted on GitHub Pages. It includes animated architecture diagrams, clickable pipeline steps, a dark theme, and a mobile layout.
 
 | File | Purpose |
 |---|---|

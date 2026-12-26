@@ -1,5 +1,4 @@
-:root{color-scheme:light;--bg:#ecdac2;--card:#f7ecd8;--ink:#2f372c;--soft:#3f544e;--line:#8a978d;--accent:#9d4517;--on:#fbf3e4;--glow:#dc8842;--teal:#2c433d}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1e2721;--card:#2c3a34;--ink:#efdec4;--soft:#b5c0b6;--line:#5d7068;--accent:#e8944f;--on:#1e2721;--glow:#d4843b;--teal:#a9bdb2}}
+:root{color-scheme:dark;--bg:#1e2721;--card:#2c3a34;--ink:#efdec4;--soft:#b5c0b6;--line:#5d7068;--accent:#e8944f;--on:#1e2721;--glow:#d4843b;--teal:#a9bdb2}
 *{box-sizing:border-box}
 body{margin:0 auto;max-width:66rem;padding:1.5rem;background:var(--bg);color:var(--ink);font:1.05rem/1.65 "Source Serif 4",Georgia,serif}
 h1,h2,h3,nav,button,summary,.cta{font-family:"Bricolage Grotesque",system-ui,sans-serif}
